@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title><![CDATA[Anther Flower Studio]]></title>
+  <link>https://example.org</link>
+  <description><![CDATA[An editorial flower studio: weekly subscriptions, events, and workshops]]></description>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.org</wp:base_site_url>
+  <wp:base_blog_url>https://example.org</wp:base_blog_url>
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login><![CDATA[admin]]></wp:author_login>
+    <wp:author_display_name><![CDATA[Anther Flower Studio]]></wp:author_display_name>
+  </wp:author>
+  <item>
+    <title><![CDATA[Anther Flower Studio: seasonal flowers, weekly, from Kensington]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[home]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Subscriptions and rates: Anther Flower Studio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[pricing]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[The studio: Anther Flower Studio, Kensington]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[about]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Write to the studio: Anther Flower Studio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[The journal: notes from Anther Flower Studio]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[blog]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[What an early frost does to an October wedding]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>The first frost at Hollowbrook usually lands in the last week of October. This year it came on the night of 16 October, two weeks early: a clear sky and 29°F by five in the morning. On the 17th we had a wedding for 140 guests at a barn outside Kennett Square, designed in March around dahlias. By the time Theo reached the farm, every dahlia left in the field was black.</p>
+<p>This is the post I promised couples I would write when it happened, because it was always going to happen to someone.</p>
+
+<h2>The plan B, written in March</h2>
+<p>Every autumn wedding we take gets a second page in the brief: what we do if the frost comes early. Couples sign it off at the same meeting as the main design, so nobody is choosing flowers in a panic the week of the wedding. For Mara and Joel, it said three things.</p>
+<ul>
+  <li>Lead with the second flush of garden roses from Larkspur Lane, which grow under hoop houses and shrug off a light frost.</li>
+  <li>Swap the dahlias in the arch and the centerpieces for roses, spray chrysanthemums and the antique hydrangea we had been drying since August.</li>
+  <li>Keep the palette, not the flowers: rust, blush and burgundy, whatever carries it.</li>
+</ul>
+
+<h2>The second flush</h2>
+<p>Garden roses bloom hard in June, rest through the heat, then flower again in September and October. The second flush is smaller, darker and slower to open, and in a cold week it holds for days. Larkspur Lane had 600 stems of 'Distant Drums' and 'Koko Loko' under cover, every one of them fine. We took 420.</p>
+
+<blockquote>
+  <p>The frost did not ruin the wedding. It edited it, which is most of what we do anyway.</p>
+</blockquote>
+
+<p>Hollowbrook had also cut a last row of dahlias the afternoon before, when the forecast turned, so we had eighty stems that came in from the field in time. They went where they would be seen closest: the bouquet, the two boutonnieres and the head table. Everything else was roses, chrysanthemums from Two Rivers, dried hydrangea, and oak branches Theo cut on the drive back, already turning.</p>
+
+<h2>What it cost, and what it changed</h2>
+<p>Nothing, for the couple. The plan B is priced into every autumn quote, so a frost never arrives as an invoice. For us it was a very early Saturday, four extra hands in the studio and a second van run to Lancaster.</p>
+<p>The arch was what guests photographed most, and it had no dahlias in it at all. Mara wrote the week after to say her grandmother thought the roses had come from her own garden. That is the best review a frost could give us.</p>
+<p>If you are planning an autumn wedding for 2027, the plan B is on page two of your brief, and we will go through it together on our first call.</p>
+<p class="signoff">Priya Nandakumar<small>Weddings and events</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Every autumn couple gets a plan B written into the brief. This month the frost came two weeks early, and the second flush of roses carried the day.]]></excerpt:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-28 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-28 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[early-frost]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/early-frost.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A blue garden rose standing among snowflakes and frosted grass under a crescent moon]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Chicken wire, pin frogs and the end of floral foam]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>The last brick of floral foam left this building in the spring of 2019, in the back of the previous tenant's car. We had found a stack of it under the old print table, still in its shrink wrap, and nobody wanted to be the person who threw it in a dumpster. So we gave it back. Seven years later, people still ask how we hold anything up without it.</p>
+<p>The short answer is that florists held flowers up for a few hundred years before foam was invented in the 1950s, and almost all of those tricks still work. The longer answer is this post.</p>
+
+<h2>What foam actually is</h2>
+<p>That green brick is a phenolic resin, a plastic, made to soak up water like a sponge. It works beautifully for about four days. Then it is crumbled, rinsed down a sink or tipped into a bin, and it does not break down. It breaks up, into fine plastic dust that ends up in drains, rivers and the soil our fourteen farms are trying to keep healthy.</p>
+<p>We did not want to buy flowers from growers who compost every leaf, then hand them back a bag of microplastic. Once we saw it that way, the decision took about a week.</p>
+
+<blockquote>
+  <p>If a mechanic cannot go in the compost or come back to the studio, it does not go in the arrangement.</p>
+</blockquote>
+
+<h2>What we use instead</h2>
+<p>Every arrangement that leaves Coral Street is held by one of four things, and all of them either come back to us or go on the compost heap at Hollowbrook.</p>
+<ul>
+  <li><strong>Chicken wire</strong>, scrunched into the neck of a vase or pinned over a trough. It is the backbone of every Statement and every installation.</li>
+  <li><strong>Pin frogs</strong>, the heavy spiked discs your grandmother kept in a drawer. Perfect for low supper tables and single heavy stems.</li>
+  <li><strong>Moss and branches</strong> from the farms, woven into a grid that holds fine stems upright.</li>
+  <li><strong>Water pouches</strong> made of paper and a thin compostable liner, which we collect from your doorstep the following Wednesday.</li>
+</ul>
+
+<figure>
+  <img src="{theme:asset:img/armful-snapdragons.jpg}" alt="A loose arrangement of coral snapdragons, orange roses and thistle in a glass jar against white" width="1200" height="1800" loading="lazy">
+  <figcaption>An Armful, held by a fist of chicken wire in the neck of the jar.</figcaption>
+</figure>
+
+<h3>What it changes about the work</h3>
+<p>Foam lets you push a stem in at any angle and have it stay there, which makes arrangements tight and a little stiff. Wire and frogs make you work with the way a stem wants to fall. Our arrangements look looser because they are: the flowers lean on each other, the way they did in the field on Monday morning.</p>
+<p>It also changes how long they last. A stem in foam drinks from a wet sponge; a stem in wire drinks from open water. Most of our flowers last a day or two longer because of it, which is the part of this story subscribers notice first.</p>
+
+<h2>What you can do at home</h2>
+<p>Keep a ball of chicken wire under the sink. Scrunch a piece about twice the width of your vase, push it into the neck, and you can arrange a Wednesday box in five minutes with no tape and no grid. If you would like to learn it properly, Jules teaches the foam free supper table on <a href="{theme:url:/}#workshops">our October workshop list</a>, and the wire is yours to keep.</p>
+<p class="signoff">Ines Calloway<small>Founder and head florist</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Seven years without a single green brick. What foam does once it leaves the studio, and the old mechanics that replaced it.]]></excerpt:encoded>
+    <wp:post_id>7</wp:post_id>
+    <wp:post_date><![CDATA[2026-09-24 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-09-24 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[floral-foam]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/floral-foam.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A tulip, an anemone and a round blue bloom held up by chicken wire in a low bowl, a pin frog beside it]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[How to make a dahlia last a week]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Dahlias have a reputation for not lasting, and some of it is earned. Bought from a supermarket bucket, a dahlia gives you three or four days before the outer petals curl and drop. Ours carry five or six days on the market report because Hollowbrook cuts them that Monday. With five small habits at home, most subscribers get a full week.</p>
+
+<h2>1. Buy them open</h2>
+<p>A dahlia does not open any further once it is cut. A tight bud stays a tight bud. So we buy them nearly open, with the center still closed and cupped, and you want to keep them that way. A dahlia with a flat, yellow, pollen-dusted center is at the end of its life, however good it looks today.</p>
+
+<h2>2. Hot water first</h2>
+<p>This is the one that surprises people. When your box arrives, cut each stem at an angle and stand the bottom two inches in water just off the boil for one minute, then move them into cool water. Dahlia stems are hollow and seal over quickly; the heat clears the airlock so they can drink. Keep the heads out of the steam with a paper bag, or the paper cone the flowers came in.</p>
+
+<h2>3. A clean knife and a clean vase</h2>
+<p>Scissors crush a hollow stem. Use a sharp knife, or pruners you keep for flowers and nothing else. Wash the vase with hot soapy water and a drop of bleach before you use it. Bacteria in the vase block the stems faster than anything else on this list.</p>
+
+<h2>4. Shallow water, changed daily</h2>
+<p>Dahlias rot from the stem up, so they want about three inches of water, not a full vase. Change it every day, and every second day cut half an inch from each stem. It takes two minutes over the sink while the kettle boils.</p>
+
+<blockquote>
+  <p>The fruit bowl is the enemy. Ripe bananas give off ethylene, and a dahlia beside one drops its petals in two days.</p>
+</blockquote>
+
+<h2>5. Keep them cool</h2>
+<p>Heat and sun shorten everything. Keep the vase away from radiators, sunny windows and the top of the fridge, and if you have a cool room, move them there overnight. Wedding florists hold dahlias at about 40°F until the morning of the day; a cool hallway at night does most of the same work.</p>
+
+<h2>What lasts longest</h2>
+<p>Not every dahlia is equal. The small, tight balls and pompons like 'Jowey Winnie' last longest, often eight or nine days. The giant dinnerplates, 'Café au Lait' included, give five or six at best, and are worth every one. If a week matters more to you than size, say so in your preferences and Wren will pack your box with the small ones.</p>
+<p>The season runs until the first frost, usually late October at Hollowbrook. The dahlia clinic on 4 October covers all of this with your hands in the bucket, and two seats are left.</p>
+<p class="signoff">Jules Okafor<small>Workshops</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Hot water, a clean knife and no fruit bowl. Five small habits that turn a four-day dahlia into a seven-day one.]]></excerpt:encoded>
+    <wp:post_id>8</wp:post_id>
+    <wp:post_date><![CDATA[2026-09-02 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-09-02 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[dahlia-week]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/dahlia-week.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A blue dahlia in full bloom with a yellow center, above seven tally marks for seven days]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Drying hydrangea the slow way]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every August the hydrangea at Two Rivers Flower Co. changes. The heads that were sky blue in July go darker and tougher, with a green or a plum flush on the outer florets. Growers call it the antique stage, and it is the only stage worth drying. Cut a hydrangea too early and it wilts flat the moment it leaves the water. Cut it now and it dries into something that lasts until spring.</p>
+
+<h2>Test the head first</h2>
+<p>Touch the florets. A fresh head feels soft and cool, like lettuce. An antique head feels papery and a little rough, and the small flowers do not bruise when you press them. If you are not sure, wait another week. The plant will not mind.</p>
+
+<h2>The slow way</h2>
+<p>Most guides tell you to hang hydrangea upside down in a dark cupboard. That works, but the heads shrink and the color goes brown. We do it the slow way, the way the grandmother of the family at Two Rivers taught them.</p>
+<ol>
+  <li>Cut the stem long, about eighteen inches, and strip every leaf.</li>
+  <li>Stand it in a vase or a jar with one inch of water, no more.</li>
+  <li>Put it somewhere out of direct sun with air moving around it. A hallway is ideal; a sunny windowsill is not.</li>
+  <li>Do not top up the water. Let it drink the inch, and walk away.</li>
+</ol>
+<p>Over about three weeks the head draws up the water, then dries from the outside in, slowly enough that it holds its shape. The blues fade to slate and denim, the greens to celadon, the plums to a dusty claret. Every head turns out a little different, which is why we never sell two the same.</p>
+
+<blockquote>
+  <p>Do nothing, on purpose, for three weeks. It is the hardest instruction we give.</p>
+</blockquote>
+
+<h2>What we do with them</h2>
+<p>In the studio we dry about 400 heads a year, standing in rows on the old print drying racks in the back room. In autumn they go into the dried wreath workshop with strawflower, statice and the grasses we hang from August on. In January and February, when nothing is growing within sixty miles, they fill out the winter boxes beside the forced branches.</p>
+<p>A dried head lasts for years if you keep it out of sun and damp. If it gathers dust, hold it upside down and give it a gentle shake, or a slow pass with a hair dryer on cool. Never let it near water again: a dried hydrangea that gets wet goes brown in an afternoon.</p>
+<p>Subscribers on the Armful and the Statement get an antique head in their box for the rest of August. Put it in an inch of water and leave it be. By the middle of September you will have the first dried flower of your winter.</p>
+<p class="signoff">Jules Okafor<small>Workshops</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Leave them in an inch of water and walk away. The antique blues from Two Rivers turn to paper in about three weeks, and keep their color all winter.]]></excerpt:encoded>
+    <wp:post_id>9</wp:post_id>
+    <wp:post_date><![CDATA[2026-08-12 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-08-12 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[drying-hydrangea]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/drying-hydrangea.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A hydrangea head, half blue and half dried to grey, in a glass jar with an inch of water]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Why we will never promise you a peony]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>This is the week. The peonies at Larkspur Lane opened on Thursday, the ones at Hollowbrook will follow by Saturday, and for about three weeks we will put them in every box we send. Then they will be gone until next June, and for the other forty-nine weeks of the year we will say no to anyone who asks for one.</p>
+<p>We get asked a lot. Peonies are the flower people picture when they picture a wedding, and a good third of our event enquiries mention them. Most come from couples marrying in September or October, and the answer is the same every time.</p>
+
+<h2>Where an October peony comes from</h2>
+<p>A peony you can buy in October was grown in Chile, New Zealand or Alaska, cut a week or more before you see it, and flown or trucked to a wholesale market in a cooler. Some of those are lovely flowers. None of them grew within sixty miles of Kensington, so none of them come through our door. We made that rule in 2017, at a Saturday stall with three farms and a chalkboard, and we have not broken it once.</p>
+
+<blockquote>
+  <p>We would rather sell you the best thing growing this week than a fair copy of something that grew last month, somewhere else.</p>
+</blockquote>
+
+<h2>What we say yes to instead</h2>
+<p>When someone asks for peonies, they usually mean something specific: big, soft, layered, a little blowsy, and pink. Whatever the month, something nearly always grows here that does the same job.</p>
+<ul>
+  <li><strong>April and May</strong>: double tulips and ranunculus from Two Rivers, which open into cups the size of a fist.</li>
+  <li><strong>Late June and July</strong>: garden roses from Larkspur Lane, the first flush, cupped and scented.</li>
+  <li><strong>August to the first frost</strong>: dahlias, above all 'Café au Lait', the size of a saucer and the color of a peony that has been told a secret.</li>
+  <li><strong>October</strong>: the second flush of roses, smaller and darker, and the last of the dahlias.</li>
+</ul>
+<p>Priya shows every couple a photo from the same week of the year before. Nobody has yet looked at an October table of dahlias and roses and asked where the peonies went.</p>
+
+<h2>While they are here</h2>
+<p>For the next three weeks every Armful and Statement carries peonies, and the Posy gets them in the last week. They arrive closed, as soft marshmallow buds, and open in a day or two on a warm counter. Cut the stems every other day and keep them away from the fruit bowl. When the petals start to drop, let them. That is the best part.</p>
+<p class="signoff">Ines Calloway<small>Founder and head florist</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Peonies have three weeks in June within sixty miles of here, and these are the three weeks. A short letter on saying no the rest of the year, and on what we say yes to instead.]]></excerpt:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-10 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-10 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[no-peonies]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/no-peonies.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[An open peony in blue and lilac under a row of twelve month boxes, only June filled in]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[The Monday run: 212 miles, fourteen farms, one van]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>The alarm goes at 4:10. By 4:40 the van is out of Coral Street with sixty empty buckets in the back, a thermos, and a clipboard holding fourteen lines, one for each farm. By noon the buckets are full and the clipboard is a mess. This is the Monday run, and I have driven it every week since 2020.</p>
+
+<h2>The loop</h2>
+<p>It is 212 miles, a rough circle with the studio in the middle and nothing more than sixty miles out. I drive it clockwise in spring, because the Bucks County farms cut first, and the other way round in high summer, when Lancaster is ready earliest and the heat makes every minute count. The four biggest stops, in this week's order:</p>
+<ol>
+  <li><strong>Two Rivers Flower Co.</strong>, Bucks County, 22 miles. Ranunculus and anemones from the hoop houses, and the first sweet peas.</li>
+  <li><strong>Mill Creek Growers</strong>, South Jersey, over the bridge and back. Tulips in crates, still tight.</li>
+  <li><strong>Larkspur Lane</strong>, Lancaster, 51 miles and the furthest out. Tulips by the thousand in April, roses from June.</li>
+  <li><strong>Hollowbrook Farm</strong>, Chester County, 38 miles, always last, because it is also where our compost goes.</li>
+</ol>
+<p>The other ten are smaller, some of them a single field behind a house, and I would rather not put them on a map until they say I can.</p>
+
+<h2>How a farm visit goes</h2>
+<p>Each stop takes twelve to twenty minutes. The grower has cut at first light and the stems are standing in water in a cooler or a shady barn. I look at everything before I buy anything, because Ines will ask what I left behind and why. We pay the price the farm sets, on the day, and we take seconds: short stems, bent necks, a tulip that opened early. Seconds go into the workshops and the Posy, where nobody minds a curve.</p>
+
+<blockquote>
+  <p>The best stem of the week is usually the one the grower did not plan to sell.</p>
+</blockquote>
+
+<p>The buckets ride sorted by farm, so the afternoon crew can label each one for the market report straight off the clipboard. The van holds about 3,000 stems in April and nearer 4,500 in August, when the dahlias and zinnias come in and the buckets get crowded.</p>
+
+<h2>Why not a wholesaler</h2>
+<p>A wholesaler would deliver to the door. It would also deliver tulips from the same three greenhouses every florist in the city buys from, cut a week ago. On the Monday run, nothing in the van was cut more than six hours before it went into a bucket, and every farm is paid before I leave the yard.</p>
+<p>The cost is a long morning, a van with 140,000 miles on it, and about forty dollars of diesel. I am home by noon, the team conditions everything through the afternoon, and on Wednesday it is on your table. On Tuesday I sleep in.</p>
+<p class="signoff">Theo Marchetti<small>Grower relations</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Leave Coral Street at 4:40am, home by noon with every bucket full. A ride along on the loop that fills Wednesday's boxes, in the week the Lancaster tulips peak.]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-04-22 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-04-22 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[monday-run]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/monday-run.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A map of a small van on a dashed loop through fourteen farms, with the flower studio at the center]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Forcing branches: spring in a bucket in February]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every February someone writes to ask whether we have closed for the winter. We have not. We have just stopped pretending a Kensington February has flowers in it. Nothing blooms outdoors within sixty miles of Coral Street between Christmas and the middle of March, and our one rule says we only sell what grows inside that circle. So for six weeks a year the boxes are built on branches, cut bare and forced open in the warm.</p>
+
+<h2>What forcing is</h2>
+<p>A flowering shrub sets its buds the summer before. By late January those buds have had their cold, and they only need warmth and water to finish the job. Cut a branch, bring it inside, and you are telling it spring came early. Depending on the shrub, it believes you in ten days or in five weeks.</p>
+<p>Theo cuts for us at three farms through January and February: quince and forsythia at Hollowbrook in Chester County, cherry and crabapple at an orchard outside Kutztown, and pussy willow from the creek bank at Two Rivers. They come back to the warm room at the back of the studio, the one with the old print drying racks, and stand in buckets of tepid water until they wake up.</p>
+
+<h2>How long each one takes</h2>
+<ul>
+  <li><strong>Forsythia</strong>: ten to fourteen days. The easiest, and the brightest yellow you will see until April.</li>
+  <li><strong>Quince</strong>: two to three weeks. Coral, apricot or white flowers on hard black stems, and it lasts.</li>
+  <li><strong>Cherry</strong>: two to four weeks. Pale pink and gone in a week once it opens, so we time it to the Wednesday.</li>
+  <li><strong>Crabapple</strong>: three to four weeks, with buds that open deep pink and fade to white.</li>
+  <li><strong>Pussy willow</strong>: already done when we cut it. It needs no water at all and dries where it stands.</li>
+</ul>
+
+<blockquote>
+  <p>A February box is mostly wood. Then one Wednesday the forsythia opens in the van, and everyone writes in.</p>
+</blockquote>
+
+<h2>Forcing at home</h2>
+<p>You can do this with any spring shrub in your yard, or a friend's, on a day above freezing. Choose branches with fat, round buds; the thin, flat ones are leaf buds. Cut at an angle with sharp pruners, then split the bottom two inches of each stem with a knife so it can drink. Stand them in a bucket of lukewarm water somewhere cool and bright, out of direct sun, and mist the buds every day or two. Change the water each week, and cut an inch off the stems when you do.</p>
+<p>When the first flowers show color, move them into a vase in a warm room and they will open within a day or two. If you want them faster, keep the bucket in the bathroom and run the shower hot for a few minutes each morning.</p>
+<p>Our February Posy is three branches and a handful of pussy willow. The Armful adds hellebores from the one grower in Lancaster who keeps a greenhouse through the winter, heated with wood from his own lot. The first tulips arrive in the second week of March, and we stop talking about branches until next year.</p>
+<p class="signoff">Jules Okafor<small>Workshops</small></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Nothing flowers within sixty miles of Kensington in February, so we bring spring indoors early. Quince, forsythia and cherry, cut in the cold and coaxed open in ten days to four weeks.]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-02-25 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-02-25 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[forcing-branches]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/forcing-branches.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[Cut branches covered in white blossom, standing in a tall blue bucket]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+</channel>
+</rss>

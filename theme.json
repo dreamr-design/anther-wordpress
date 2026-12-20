@@ -1,0 +1,114 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "palette": [
+        {
+          "slug": "paper",
+          "name": "Paper",
+          "color": "#f2f1ed"
+        },
+        {
+          "slug": "paper-2",
+          "name": "Paper 2",
+          "color": "#e6e4dd"
+        },
+        {
+          "slug": "card",
+          "name": "Card",
+          "color": "#fbfaf7"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#cfccc4"
+        },
+        {
+          "slug": "ink",
+          "name": "Ink",
+          "color": "#121212"
+        },
+        {
+          "slug": "ink-2",
+          "name": "Ink 2",
+          "color": "#55534e"
+        },
+        {
+          "slug": "on-dark",
+          "name": "On Dark",
+          "color": "#f2f1ed"
+        },
+        {
+          "slug": "mist",
+          "name": "Mist",
+          "color": "#a9a7a0"
+        },
+        {
+          "slug": "line-dark",
+          "name": "Line Dark",
+          "color": "#34332f"
+        },
+        {
+          "slug": "delph",
+          "name": "Delph",
+          "color": "#2433c9"
+        },
+        {
+          "slug": "delph-deep",
+          "name": "Delph Deep",
+          "color": "#18228f"
+        },
+        {
+          "slug": "delph-soft",
+          "name": "Delph Soft",
+          "color": "#dadcf6"
+        },
+        {
+          "slug": "pollen",
+          "name": "Pollen",
+          "color": "#dceb5a"
+        },
+        {
+          "slug": "pollen-deep",
+          "name": "Pollen Deep",
+          "color": "#c3d43a"
+        }
+      ]
+    },
+    "spacing": {
+      "blockGap": null
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "Familjen Grotesk",
+          "slug": "familjen-grotesk",
+          "fontFamily": "\"Familjen Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Noto Serif Display",
+          "slug": "noto-serif-display",
+          "fontFamily": "\"Noto Serif Display\", Didot, \"Bodoni 72\", Georgia, serif"
+        }
+      ]
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}
