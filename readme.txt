@@ -11,7 +11,7 @@ An editorial flower studio: weekly subscriptions, events, and workshops
 
 Anther Flower Studio, a fictional five-person editorial flower studio in a former print works in Kensington, Philadelphia. It sells weekly and fortnightly subscriptions (the Posy, the Armful, the Statement, and the Studio plan for offices and events), weddings and events, and small workshops, all from fourteen farms within sixty miles. The site is dressed as the studio's weekly magazine, "Anther Weekly, No. 39".
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/anther/preview
+Live demo: https://dreamrdesign.com/websites/anther/preview
 
 == Installation ==
 
@@ -23,4 +23,4 @@ Live demo: https://dreamr-design.github.io/dreamr-web/websites/anther/preview
 
 == Copyright ==
 
-Anther WordPress theme, by Dreamr (https://dreamr-design.github.io/dreamr-web). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
+Anther WordPress theme, by Dreamr (https://dreamrdesign.com). The PHP code is under the license above; the design, stylesheet, scripts, images and copy are under LICENSE.md.
